@@ -1,16 +1,18 @@
-## Hi there 👋
+## *greetings* :)
 
-<!--
-**itstheguy4873/itstheguy4873** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+i make tools and software for myself. sometimes i decide to put it on github.
 
-Here are some ideas to get you started:
+i know:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* a little bit of C#
+* lua/luau
+* python
+
+i use ai to help me make stuff. i don't, however, use it to do ***everything***. that's lazy.
+
+### **MY CODING SUCKS, DON'T EXPECT PRODUCTION GRADE SOFTWARE FROM ME (yet)!!!!**
+
+---
+
+*"The problem is not the problem. The problem is your attitude about the problem."*  
+-- a wise person
